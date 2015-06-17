@@ -1,3 +1,0 @@
-== The Floodlight REST API == 
-
-https://floodlight.atlassian.net/wiki/display/floodlightcontroller/Floodlight+REST+API
