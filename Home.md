@@ -4,7 +4,7 @@ The anomaly detection stores a record of all API calls made to the northbound in
 
 Please note that this feature is unvalidated, its success rate is unknown. The performance hit is unknown. 
 
-Don't use this in production, it is only fit for testing purposes. 
+Don't use this in production, it is only fit for testing purposes. It is based on the 1.1 release of Floodlight.
 
 This was created for a research project at the University of Amsterdam, for my master's degree in System and Network Engineering. [www.os3.nl](https://www.os3.nl)
 
